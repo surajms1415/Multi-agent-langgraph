@@ -273,6 +273,3 @@ langgraph-multi-agent/
 
 ---
 
-## 📄 License
-
-MIT
